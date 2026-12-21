@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Dimmi brand: Wald, Minze, Kreide, Sonne. */
+@theme inline {
+  --color-ink: #0f2e2a;
+  --color-ink-2: #2f4a45;
+  --color-paper: #f6f4ee;
+  --color-mint: #3ddc97;
+  --color-mint-dark: #138a5b;
+  --color-mint-soft: #e7faf1;
+  --color-sun: #ffc94a;
+  --color-line: #e3e0d6;
+  --color-muted: #56706a;
+  --color-danger: #b42318;
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-jakarta);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+}
+
+.card {
+  @apply rounded-3xl border border-line bg-white p-6;
+}
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-paper hover:opacity-90 disabled:opacity-50;
+}
+.btn-mint {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-mint px-7 py-4 text-base font-bold text-ink hover:brightness-95 disabled:opacity-50;
+}
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink/20 px-7 py-4 text-base font-semibold text-ink hover:bg-white;
+}
+.btn-light {
+  @apply inline-flex items-center justify-center rounded-full border border-line bg-white px-3 py-1 text-sm hover:bg-paper;
+}
+.input {
+  @apply w-full rounded-xl border border-line bg-white px-3 py-2.5 text-base outline-none focus:border-ink;
+}
+.label {
+  @apply mb-1 block text-sm font-semibold;
+}
+.h2 {
+  @apply font-display text-xl font-extrabold;
+}
