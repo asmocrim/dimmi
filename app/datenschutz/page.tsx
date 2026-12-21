@@ -61,7 +61,7 @@ export default function DatenschutzPage() {
             Schnittstelle nicht zum Training seiner Modelle. Grundlage: Standardvertragsklauseln.
           </li>
           <li>
-            <strong>Supabase Inc.:</strong> Datenbank, gespeichert in der EU (Frankfurt).
+            <strong>Supabase Inc.:</strong> Datenbank, gespeichert in der Schweiz (Zürich).
           </li>
           <li>
             <strong>Netlify Inc., USA:</strong> Hosting von Dimmi und dieser Website.
