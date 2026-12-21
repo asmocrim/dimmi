@@ -1,6 +1,6 @@
 import Script from 'next/script'
 import Link from 'next/link'
-import { Logo, Mark } from './components/Logo'
+import { ChatIcon, Logo, Mark } from './components/Logo'
 import { OpenChat } from './components/OpenChat'
 
 const Check = () => (
@@ -54,13 +54,13 @@ const included = [
   'Bis 2000 Nachrichten pro Monat',
   'Einrichtung, Test und Einbau durch uns',
   'Anpassungen der Infos jederzeit inklusive',
-  'Daten in der EU, nach Schweizer DSG',
+  'Daten in der Schweiz, nach Schweizer DSG',
 ]
 
 const faqs = [
   ['Erfindet Dimmi Antworten?', 'Dimmi ist angewiesen, nur mit deinen Infos zu antworten. Fehlt etwas, sagt Dimmi das und bietet an, die Frage an dich weiterzugeben. Ganz ausschliessen kann man Fehler bei KI nie, darum siehst du jedes Gespräch und kannst die Infos jederzeit ergänzen.'],
   ['Brauche ich eine neue Website?', 'Nein. Dimmi kommt mit einer Zeile Code auf deine bestehende Website. Den Einbau machen wir für dich.'],
-  ['Was passiert mit den Daten?', 'Gespeichert wird in der EU (Frankfurt). Die KI dahinter ist Claude von Anthropic; Gespräche werden nicht zum Training verwendet. Du bekommst von uns einen Auftragsbearbeitungsvertrag nach DSG. Nach 180 Tagen löschen wir alte Gespräche.'],
+  ['Was passiert mit den Daten?', 'Gespeichert wird in der Schweiz (Zürich). Die KI dahinter ist Claude von Anthropic; Gespräche werden nicht zum Training verwendet. Du bekommst von uns einen Auftragsbearbeitungsvertrag nach DSG. Nach 180 Tagen löschen wir alte Gespräche.'],
   ['Kann ich jederzeit kündigen?', 'Ja, monatlich. Keine Mindestlaufzeit.'],
   ['Was, wenn mehr als 2000 Nachrichten kommen?', 'Dann melden wir uns bei dir. Bei den meisten KMU-Websites reicht das locker.'],
 ]
@@ -83,7 +83,7 @@ function Phone() {
           <div className="mt-2 h-3 w-48 rounded bg-[#1F3A5F]/10" />
           <div className="absolute bottom-4 right-4 w-[300px] overflow-hidden rounded-2xl bg-white shadow-[0_12px_40px_rgba(0,0,0,.18)]">
             <div className="flex items-center gap-2 bg-[#1F3A5F] px-3 py-2.5 text-white">
-              <Mark size={20} color="#fff" dots="#1F3A5F" />
+              <ChatIcon size={20} color="#fff" dots="#1F3A5F" />
               <p className="text-sm font-bold">Garage Huber</p>
             </div>
             <div className="grid gap-2 bg-[#F7F7F4] p-3 text-[13px] leading-snug">
@@ -132,7 +132,7 @@ export default function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <OpenChat className="btn-mint">
-                <Mark size={22} color="#0F2E2A" dots="#3DDC97" /> Frag Dimmi jetzt
+                <Mark size={22} color="#0F2E2A" letter="#3DDC97" /> Frag Dimmi jetzt
               </OpenChat>
               <a href="#preis" className="btn-ghost">Preis ansehen</a>
             </div>
