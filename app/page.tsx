@@ -54,7 +54,7 @@ const included = [
   'Bis 2000 Nachrichten pro Monat',
   'Einrichtung, Test und Einbau durch uns',
   'Anpassungen der Infos jederzeit inklusive',
-  'Daten in der EU, nach Schweizer DSG',
+  'Daten in der Schweiz, nach Schweizer DSG',
 ]
 
 const faqs = [
