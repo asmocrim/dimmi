@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Mark } from '@/app/components/Logo'
+import { ChatIcon } from '@/app/components/Logo'
 
 type Msg = { role: 'user' | 'assistant'; content: string; error?: boolean }
 type Saved = { conversationId: string | null; messages: Msg[] }
@@ -153,7 +153,7 @@ export function ChatWindow(props: { siteKey: string; name: string; greeting: str
     <div className={`flex flex-col bg-white ${embed ? 'h-dvh' : 'mx-auto h-dvh max-w-lg sm:my-6 sm:h-[calc(100dvh-3rem)] sm:overflow-hidden sm:rounded-3xl sm:border sm:border-line'}`}>
       <header className="flex items-center gap-3 px-4 py-3.5" style={{ background: color, color: fg }}>
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/15">
-          <Mark size={26} color={fg === '#fff' ? '#fff' : '#0F2E2A'} dots={color} edge={color} back={fg === '#fff' ? 'rgba(255,255,255,.55)' : 'rgba(15,46,42,.45)'} />
+          <ChatIcon size={26} color={fg === '#fff' ? '#fff' : '#0F2E2A'} dots={color} />
         </span>
         <div className="min-w-0 flex-1">
           <p className="truncate font-display text-[17px] font-bold leading-tight">{name}</p>
