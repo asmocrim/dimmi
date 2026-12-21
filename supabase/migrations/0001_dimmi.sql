@@ -92,7 +92,7 @@ Einrichtung:
 - Farbe und Begrüssung passen wir an das Geschäft an.
 
 Preis:
-- Einrichtung einmalig CHF 690.
+- Einrichtung einmalig CHF 290.
 - Danach CHF 79 pro Monat. Darin enthalten: bis 2000 Nachrichten pro Monat, Anpassungen der Infos durch uns, Support per E-Mail.
 - Monatlich kündbar, keine Mindestlaufzeit.
 

@@ -207,7 +207,7 @@ export default function Home() {
               <p className="font-display text-5xl font-extrabold">
                 CHF 79<span className="text-xl font-bold text-muted"> / Monat</span>
               </p>
-              <p className="mt-2 text-ink-2">+ CHF 690 einmalig für Einrichtung und Einbau. Monatlich kündbar.</p>
+              <p className="mt-2 text-ink-2">+ CHF 290 einmalig für Einrichtung und Einbau. Monatlich kündbar.</p>
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                 {included.map((x) => (
                   <li key={x} className="flex gap-2 text-[15px]">
