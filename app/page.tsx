@@ -60,7 +60,7 @@ const included = [
 const faqs = [
   ['Erfindet Dimmi Antworten?', 'Dimmi ist angewiesen, nur mit deinen Infos zu antworten. Fehlt etwas, sagt Dimmi das und bietet an, die Frage an dich weiterzugeben. Ganz ausschliessen kann man Fehler bei KI nie, darum siehst du jedes Gespräch und kannst die Infos jederzeit ergänzen.'],
   ['Brauche ich eine neue Website?', 'Nein. Dimmi kommt mit einer Zeile Code auf deine bestehende Website. Den Einbau machen wir für dich.'],
-  ['Was passiert mit den Daten?', 'Gespeichert wird in der EU (Frankfurt). Die KI dahinter ist Claude von Anthropic; Gespräche werden nicht zum Training verwendet. Du bekommst von uns einen Auftragsbearbeitungsvertrag nach DSG. Nach 180 Tagen löschen wir alte Gespräche.'],
+  ['Was passiert mit den Daten?', 'Gespeichert wird in der Schweiz (Zürich). Die KI dahinter ist Claude von Anthropic; Gespräche werden nicht zum Training verwendet. Du bekommst von uns einen Auftragsbearbeitungsvertrag nach DSG. Nach 180 Tagen löschen wir alte Gespräche.'],
   ['Kann ich jederzeit kündigen?', 'Ja, monatlich. Keine Mindestlaufzeit.'],
   ['Was, wenn mehr als 2000 Nachrichten kommen?', 'Dann melden wir uns bei dir. Bei den meisten KMU-Websites reicht das locker.'],
 ]

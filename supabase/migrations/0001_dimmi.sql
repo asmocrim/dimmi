@@ -100,7 +100,7 @@ Für wen:
 - KMU, die oft die gleichen Fragen per Telefon oder E-Mail bekommen: Handwerk, Garagen, Praxen, Treuhand, Immobilien, Gastro, Fitness, Schulen, Coiffeure und viele mehr.
 
 Datenschutz:
-- Daten in der EU gespeichert (Frankfurt). Die KI ist Claude von Anthropic. Gespräche werden nicht zum Training verwendet. Nach Schweizer Datenschutzgesetz (DSG), mit Auftragsbearbeitungsvertrag.
+- Daten in der Schweiz gespeichert (Zürich). Die KI ist Claude von Anthropic. Gespräche werden nicht zum Training verwendet. Nach Schweizer Datenschutzgesetz (DSG), mit Auftragsbearbeitungsvertrag.
 - Keine Cookies für Werbung oder Tracking.
 
 Über jimp.ai:
