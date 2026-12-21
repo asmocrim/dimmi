@@ -250,6 +250,7 @@ export default function Home() {
           <Logo size={20} /> <span>by <a className="hover:underline" href="https://www.jimp.ai">jimp.ai</a>, Zürich</span>
         </span>
         <span className="flex gap-5">
+          <Link className="hover:underline" href="/agb">AGB</Link>
           <Link className="hover:underline" href="/datenschutz">Datenschutz</Link>
           <a className="hover:underline" href="https://www.jimp.ai/impressum">Impressum</a>
           <a className="hover:underline" href="mailto:anton@jimp.ai">anton@jimp.ai</a>
