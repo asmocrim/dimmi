@@ -12,6 +12,8 @@ Optional: `data-teaser="off"` (no greeting bubble), `data-open="true"` (opens ri
 
 Next.js 16 on Netlify, Supabase (tables `dimmi_*` in the shared jimp.ai project), Claude API (`claude-haiku-5-5`, effort low), Resend for lead emails.
 
+Hosting: Netlify app `rondina-jimp`, primary domain rondina.jimp.ai; dimmi.jimp.ai stays as an extra address so old embeds keep working.
+
 | Path | What |
 | --- | --- |
 | `/` | Sales page; its own chat bubble is the live demo (site with key `demo`, answers about Rondina, leads to anton@jimp.ai) |
