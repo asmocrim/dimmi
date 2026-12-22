@@ -1,5 +1,5 @@
-/* Dimmi by jimp.ai – website chat. Embed:
-   <script src="https://dimmi.jimp.ai/widget.js" data-key="YOUR_KEY" async></script> */
+/* Rondina by jimp.ai – website chat. Embed:
+   <script src="https://rondina.jimp.ai/widget.js" data-key="YOUR_KEY" async></script> */
 (function () {
   var script = document.currentScript
   if (!script || window.__dimmiLoaded) return
@@ -90,7 +90,7 @@
       if (e.origin !== base || !e.data || e.data.dimmi !== 'close') return
       setOpen(false)
     })
-    window.Dimmi = { open: function () { setOpen(true) }, close: function () { setOpen(false) } }
+    window.Rondina = window.Dimmi = { open: function () { setOpen(true) }, close: function () { setOpen(false) } }
 
     var seen = false
     try { seen = sessionStorage.getItem('dimmi-teaser') === '1' } catch (e) {}

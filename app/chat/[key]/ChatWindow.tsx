@@ -252,12 +252,12 @@ export function ChatWindow(props: { siteKey: string; name: string; greeting: str
             <span>Anfrage gesendet ✓</span>
           )}
           <span>
-            <a href="https://dimmi.jimp.ai/datenschutz" target="_blank" rel="noopener noreferrer" className="hover:underline">
+            <a href="https://rondina.jimp.ai/datenschutz" target="_blank" rel="noopener noreferrer" className="hover:underline">
               Datenschutz
             </a>
             {' · '}
-            <a href="https://dimmi.jimp.ai" target="_blank" rel="noopener noreferrer" className="hover:underline">
-              Dimmi by jimp.ai
+            <a href="https://rondina.jimp.ai" target="_blank" rel="noopener noreferrer" className="hover:underline">
+              Rondina by jimp.ai
             </a>
           </span>
         </div>

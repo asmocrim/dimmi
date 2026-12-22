@@ -5,7 +5,7 @@ import { env } from '@/lib/env'
 import { importWebsiteAdmin, isAdmin, login, saveSite } from './actions'
 
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'Admin · Dimmi', robots: { index: false } }
+export const metadata = { title: 'Admin · Rondina', robots: { index: false } }
 
 function SiteForm({ s }: { s?: Site }) {
   return (

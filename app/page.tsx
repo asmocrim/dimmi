@@ -10,7 +10,7 @@ const Check = () => (
 )
 
 const pains = [
-  ['Das Telefon klingelt mitten in der Arbeit', '«Habt ihr am Samstag offen?» Zum fünften Mal heute. Dimmi beantwortet das, bevor jemand anruft.'],
+  ['Das Telefon klingelt mitten in der Arbeit', '«Habt ihr am Samstag offen?» Zum fünften Mal heute. Rondina beantwortet das, bevor jemand anruft.'],
   ['E-Mails mit Fragen, die längst auf der Website stehen', 'Niemand liest fünf Unterseiten. Aber fast alle stellen gern eine kurze Frage.'],
   ['Besucher gehen, ohne sich zu melden', 'Abends um zehn will niemand ein Formular ausfüllen. Ein Chat, der sofort antwortet, schon.'],
 ]
@@ -18,30 +18,30 @@ const pains = [
 const features = [
   {
     title: 'Antwortet nur mit deinen Infos',
-    text: 'Dimmi kennt deine Website und alles, was du uns gibst: Zeiten, Preise, Ablauf, Anfahrt. Was Dimmi nicht weiss, erfindet er nicht, sondern gibt die Frage an dich weiter.',
+    text: 'Rondina kennt deine Website und alles, was du uns gibst: Zeiten, Preise, Ablauf, Anfahrt. Was Rondina nicht weiss, erfindet sie nicht, sondern gibt die Frage an dich weiter.',
     icon: <path d="M12 3 4 6v6c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V6z M9 12l2 2 4-4" />,
   },
   {
     title: 'Anfragen direkt in dein Postfach',
-    text: 'Will jemand eine Offerte, einen Termin oder einen Rückruf, fragt Dimmi nach Name und Kontakt und schickt dir alles per E-Mail, mit dem ganzen Gespräch.',
+    text: 'Will jemand eine Offerte, einen Termin oder einen Rückruf, fragt Rondina nach Name und Kontakt und schickt dir alles per E-Mail, mit dem ganzen Gespräch.',
     icon: <path d="M3 6h18v12H3z M3 7l9 6 9-6" />,
   },
   {
     title: 'Spricht die Sprache deiner Kunden',
-    text: 'Deutsch, Französisch, Italienisch, Englisch, Portugiesisch, Albanisch und viele mehr. Dimmi antwortet in der Sprache, in der gefragt wird.',
+    text: 'Deutsch, Französisch, Italienisch, Englisch, Portugiesisch, Albanisch und viele mehr. Rondina antwortet in der Sprache, in der gefragt wird.',
     icon: <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M3 12h18 M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" />,
   },
   {
     title: 'Du siehst jedes Gespräch',
-    text: 'Auf deiner eigenen Dimmi-Seite liest du alle Fragen nach und passt die Infos selbst an. So merkst du auch, was auf deiner Website fehlt.',
+    text: 'Auf deiner eigenen Rondina-Seite liest du alle Fragen nach und passt die Infos selbst an. So merkst du auch, was auf deiner Website fehlt.',
     icon: <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" />,
   },
 ]
 
 const steps = [
   ['Wir lesen deine Website ein', 'Und ergänzen in einem 20-Minuten-Gespräch, was Kunden sonst noch fragen.'],
-  ['Wir bauen Dimmi ein', 'Eine Zeile Code. Klappt mit WordPress, Wix, Jimdo, Squarespace, Webflow und jeder anderen Website.'],
-  ['Dimmi antwortet', 'Rund um die Uhr. Anfragen landen in deinem Postfach, du rufst zurück.'],
+  ['Wir bauen Rondina ein', 'Eine Zeile Code. Klappt mit WordPress, Wix, Jimdo, Squarespace, Webflow und jeder anderen Website.'],
+  ['Rondina antwortet', 'Rund um die Uhr. Anfragen landen in deinem Postfach, du rufst zurück.'],
 ]
 
 const trades = ['Handwerk', 'Garagen', 'Praxen', 'Treuhand', 'Immobilien', 'Gastro', 'Fitness', 'Schulen', 'Coiffeure', 'Hotels']
@@ -58,8 +58,8 @@ const included = [
 ]
 
 const faqs = [
-  ['Erfindet Dimmi Antworten?', 'Dimmi ist angewiesen, nur mit deinen Infos zu antworten. Fehlt etwas, sagt Dimmi das und bietet an, die Frage an dich weiterzugeben. Ganz ausschliessen kann man Fehler bei KI nie, darum siehst du jedes Gespräch und kannst die Infos jederzeit ergänzen.'],
-  ['Brauche ich eine neue Website?', 'Nein. Dimmi kommt mit einer Zeile Code auf deine bestehende Website. Den Einbau machen wir für dich.'],
+  ['Erfindet Rondina Antworten?', 'Rondina ist angewiesen, nur mit deinen Infos zu antworten. Fehlt etwas, sagt Rondina das und bietet an, die Frage an dich weiterzugeben. Ganz ausschliessen kann man Fehler bei KI nie, darum siehst du jedes Gespräch und kannst die Infos jederzeit ergänzen.'],
+  ['Brauche ich eine neue Website?', 'Nein. Rondina kommt mit einer Zeile Code auf deine bestehende Website. Den Einbau machen wir für dich.'],
   ['Was passiert mit den Daten?', 'Gespeichert wird in der Schweiz (Zürich). Die KI dahinter ist Claude von Anthropic; Gespräche werden nicht zum Training verwendet. Du bekommst von uns einen Auftragsbearbeitungsvertrag nach DSG. Nach 180 Tagen löschen wir alte Gespräche.'],
   ['Kann ich jederzeit kündigen?', 'Ja, monatlich. Keine Mindestlaufzeit.'],
   ['Was, wenn mehr als 2000 Nachrichten kommen?', 'Dann melden wir uns bei dir. Bei den meisten KMU-Websites reicht das locker.'],
@@ -68,7 +68,7 @@ const faqs = [
 function Phone() {
   return (
     <div className="relative mx-auto w-full max-w-[520px]">
-      {/* A sample SME website with Dimmi open on it. */}
+      {/* A sample SME website with Rondina open on it. */}
       <div className="overflow-hidden rounded-[22px] border border-line bg-white shadow-[0_30px_80px_-30px_rgba(15,46,42,.45)]">
         <div className="flex items-center gap-1.5 border-b border-line bg-paper px-4 py-3">
           <span className="h-2.5 w-2.5 rounded-full bg-[#E3E0D6]" />
@@ -128,15 +128,15 @@ export default function Home() {
               Deine Website beantwortet Fragen. <span className="text-mint-dark">Auch um 22 Uhr.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-2">
-              Dimmi kennt deine Öffnungszeiten, Preise und Leistungen, antwortet Besuchern sofort und schickt dir jede Anfrage per E-Mail. Eingebaut mit einer Zeile Code.
+              Rondina kennt deine Öffnungszeiten, Preise und Leistungen, antwortet Besuchern sofort und schickt dir jede Anfrage per E-Mail. Eingebaut mit einer Zeile Code.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <OpenChat className="btn-mint">
-                <Mark size={22} color="#0F2E2A" letter="#3DDC97" /> Frag Dimmi jetzt
+                <Mark size={22} color="#0F2E2A" letter="#3DDC97" /> Frag Rondina jetzt
               </OpenChat>
               <a href="#preis" className="btn-ghost">Preis ansehen</a>
             </div>
-            <p className="mt-4 text-sm text-muted">Der Chat unten rechts ist echt. Frag ihn, was du über Dimmi wissen willst.</p>
+            <p className="mt-4 text-sm text-muted">Der Chat unten rechts ist echt. Frag ihn, was du über Rondina wissen willst.</p>
           </div>
           <Phone />
         </section>
@@ -156,7 +156,7 @@ export default function Home() {
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-20 sm:px-8">
-          <h2 className="font-display text-3xl font-extrabold sm:text-4xl">Was Dimmi macht</h2>
+          <h2 className="font-display text-3xl font-extrabold sm:text-4xl">Was Rondina macht</h2>
           <div className="mt-10 grid gap-5 sm:grid-cols-2">
             {features.map((f) => (
               <div key={f.title} className="card">
@@ -200,7 +200,7 @@ export default function Home() {
             <div>
               <h2 className="font-display text-3xl font-extrabold sm:text-4xl">Ein Preis. Alles drin.</h2>
               <p className="mt-4 max-w-md text-lg leading-relaxed text-ink-2">
-                Weniger als eine Stunde Telefon pro Monat. Und Dimmi nimmt auch dann ab, wenn du nicht kannst.
+                Weniger als eine Stunde Telefon pro Monat. Und Rondina nimmt auch dann ab, wenn du nicht kannst.
               </p>
             </div>
             <div className="card p-8">
@@ -218,7 +218,7 @@ export default function Home() {
               </ul>
               <div className="mt-8 flex flex-wrap gap-3">
                 <OpenChat className="btn-mint">Im Chat anfragen</OpenChat>
-                <a className="btn-ghost" href="mailto:anton@jimp.ai?subject=Dimmi">anton@jimp.ai</a>
+                <a className="btn-ghost" href="mailto:anton@jimp.ai?subject=Rondina">anton@jimp.ai</a>
               </div>
             </div>
           </div>
@@ -239,7 +239,7 @@ export default function Home() {
               ))}
             </div>
             <p className="mt-8 text-ink-2">
-              Noch eine Frage? <OpenChat className="font-semibold underline">Frag Dimmi.</OpenChat>
+              Noch eine Frage? <OpenChat className="font-semibold underline">Frag Rondina.</OpenChat>
             </p>
           </div>
         </section>

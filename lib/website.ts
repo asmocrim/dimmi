@@ -1,4 +1,4 @@
-// Reads a business website into plain text, so Dimmi has something to answer from on day one.
+// Reads a business website into plain text, so Rondina has something to answer from on day one.
 
 const MAX_PAGES = 8
 const MAX_CHARS = 40000
@@ -55,7 +55,7 @@ export function allowedUrl(raw: string): URL | null {
 async function get(url: string): Promise<string | null> {
   try {
     const res = await fetch(url, {
-      headers: { 'user-agent': 'DimmiBot/1.0 (+https://dimmi.jimp.ai)' },
+      headers: { 'user-agent': 'RondinaBot/1.0 (+https://rondina.jimp.ai)' },
       redirect: 'follow',
       signal: AbortSignal.timeout(8000),
     })

@@ -2,9 +2,9 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Logo } from '../components/Logo'
 
-export const metadata: Metadata = { title: 'AGB · Dimmi by jimp.ai' }
+export const metadata: Metadata = { title: 'AGB · Rondina by jimp.ai' }
 
-// Public AGB for Dimmi, adapted 21 Dec 2026 from the Pleno AGB (three-part split: order form, AVV, AGB).
+// Public AGB for Rondina, adapted 21 Dec 2026 from the Pleno AGB (three-part split: order form, AVV, AGB).
 // Services and prices live in the order form doc, data duties in the AVV doc.
 // Not legal advice: keep in sync with the docs after the lawyer's review.
 const H2 = ({ children }: { children: React.ReactNode }) => <h2 className="mt-10 font-display text-xl font-extrabold text-ink">{children}</h2>
@@ -19,7 +19,7 @@ export default function AgbPage() {
       </header>
       <main className="mx-auto max-w-[760px] px-6 pb-20 pt-10 leading-relaxed text-ink-2 sm:px-8 [&_a]:underline [&_li]:mt-1.5 [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:pl-6">
         <h1 className="font-display text-4xl font-extrabold text-ink">Allgemeine Geschäftsbedingungen (AGB)</h1>
-        <p className="text-sm text-muted">Dimmi by jimp.ai · Stand: 21. Dezember 2026</p>
+        <p className="text-sm text-muted">Rondina by jimp.ai · Stand: 21. Dezember 2026</p>
 
         <H2>1. Parteien, Geltung und Vertragsschluss</H2>
         <p>
@@ -27,10 +27,10 @@ export default function AgbPage() {
           8051 Zürich, <a href="mailto:anton@jimp.ai">anton@jimp.ai</a>, nachfolgend «jimp.ai».
         </p>
         <p>
-          <strong>Kunde:</strong> das Unternehmen, das Dimmi bestellt, nachfolgend «Kunde».
+          <strong>Kunde:</strong> das Unternehmen, das Rondina bestellt, nachfolgend «Kunde».
         </p>
         <p>
-          1.1 Diese AGB regeln die Nutzung des Dienstes <strong>Dimmi by jimp.ai</strong> (dimmi.jimp.ai), eines Chats mit künstlicher
+          1.1 Diese AGB regeln die Nutzung des Dienstes <strong>Rondina by jimp.ai</strong> (rondina.jimp.ai), eines Chats mit künstlicher
           Intelligenz (KI) für die Website des Kunden. Sie gelten nur für Unternehmen, nicht für Konsumentinnen und Konsumenten.
         </p>
         <p>
@@ -51,17 +51,17 @@ export default function AgbPage() {
         <H2>2. Leistungen</H2>
         <p>2.1 Welche Leistungen enthalten sind und wie viele Nachrichten pro Monat, steht in der Bestellung.</p>
         <p>
-          2.2 <strong>KI-Antworten:</strong> Dimmi beantwortet Fragen automatisch mit einem KI-Modell, gestützt auf die Infos des Kunden
+          2.2 <strong>KI-Antworten:</strong> Rondina beantwortet Fragen automatisch mit einem KI-Modell, gestützt auf die Infos des Kunden
           und die Texte seiner Website. KI-Antworten können unvollständig oder falsch sein. Der Chat weist die Besucherinnen und
           Besucher darauf hin. jimp.ai garantiert keine bestimmte Qualität einzelner Antworten und keine bestimmte Anzahl Anfragen
           oder Aufträge.
         </p>
         <p>
-          2.3 Dimmi gibt keine verbindlichen Offerten, Preise oder Zusagen im Namen des Kunden ab. Verbindlich ist nur, was der Kunde
+          2.3 Rondina gibt keine verbindlichen Offerten, Preise oder Zusagen im Namen des Kunden ab. Verbindlich ist nur, was der Kunde
           selbst bestätigt.
         </p>
         <p>
-          2.4 jimp.ai darf Dimmi weiterentwickeln, Funktionen ändern und das KI-Modell wechseln, solange die vereinbarten Kernleistungen
+          2.4 jimp.ai darf Rondina weiterentwickeln, Funktionen ändern und das KI-Modell wechseln, solange die vereinbarten Kernleistungen
           erhalten bleiben.
         </p>
 
@@ -69,14 +69,14 @@ export default function AgbPage() {
         <p>
           3.1 <strong>Infos und Inhalte:</strong> Der Kunde liefert richtige und aktuelle Infos (z.B. Öffnungszeiten, Preise, Leistungen)
           und hält sie auf seiner Kundenseite aktuell. Für diese Inhalte und für die Texte seiner Website ist er verantwortlich und hat
-          die nötigen Rechte. Er prüft die Antworten von Dimmi nach dem Start mit einigen Testfragen.
+          die nötigen Rechte. Er prüft die Antworten von Rondina nach dem Start mit einigen Testfragen.
         </p>
         <p>
-          3.2 <strong>Datenschutzerklärung:</strong> Der Kunde nennt Dimmi by jimp.ai in der Datenschutzerklärung seiner Website
-          (Vorlage: <a href="/datenschutz">dimmi.jimp.ai/datenschutz</a>).
+          3.2 <strong>Datenschutzerklärung:</strong> Der Kunde nennt Rondina by jimp.ai in der Datenschutzerklärung seiner Website
+          (Vorlage: <a href="/datenschutz">rondina.jimp.ai/datenschutz</a>).
         </p>
         <p>
-          3.3 <strong>Keine sensiblen Themen:</strong> Der Kunde setzt Dimmi nicht so ein, dass Besucherinnen und Besucher
+          3.3 <strong>Keine sensiblen Themen:</strong> Der Kunde setzt Rondina nicht so ein, dass Besucherinnen und Besucher
           Gesundheitsdaten oder andere besonders schützenswerte Daten eingeben sollen, und nicht für Rechts-, Medizin- oder
           Finanzberatung.
         </p>
@@ -85,7 +85,7 @@ export default function AgbPage() {
           weiter und meldet jimp.ai sofort, wenn er in falsche Hände geraten könnte.
         </p>
         <p>
-          3.5 <strong>Kein Missbrauch:</strong> Dimmi darf nicht für täuschende oder rechtswidrige Inhalte genutzt werden. Bei einem
+          3.5 <strong>Kein Missbrauch:</strong> Rondina darf nicht für täuschende oder rechtswidrige Inhalte genutzt werden. Bei einem
           klaren Verstoss darf jimp.ai den Chat sofort pausieren und informiert den Kunden.
         </p>
         <p>
@@ -122,18 +122,18 @@ export default function AgbPage() {
           Der Kunde kann dann auf das Inkrafttreten hin kündigen.
         </p>
         <p>
-          4.8 <strong>Nach dem Ende:</strong> Dimmi antwortet ab dem letzten Vertragstag nicht mehr; der Kunde entfernt den Code von seiner
+          4.8 <strong>Nach dem Ende:</strong> Rondina antwortet ab dem letzten Vertragstag nicht mehr; der Kunde entfernt den Code von seiner
           Website. Was mit den Daten geschieht, regelt der AVV.
         </p>
 
         <H2>5. Verfügbarkeit und Support</H2>
         <p>
-          5.1 jimp.ai betreibt Dimmi mit der Sorgfalt eines gewissenhaften Anbieters, garantiert aber keine ununterbrochene
-          Verfügbarkeit. Dimmi hängt von Anthropic (KI-Modell), Supabase, Netlify und Resend ab. Antworten oder E-Mails können sich
+          5.1 jimp.ai betreibt Rondina mit der Sorgfalt eines gewissenhaften Anbieters, garantiert aber keine ununterbrochene
+          Verfügbarkeit. Rondina hängt von Anthropic (KI-Modell), Supabase, Netlify und Resend ab. Antworten oder E-Mails können sich
           verzögern oder ausfallen.
         </p>
         <p>
-          5.2 Zum Schutz vor Missbrauch begrenzt Dimmi die Anzahl Nachrichten pro Gespräch und neue Gespräche pro Besucher und Tag.
+          5.2 Zum Schutz vor Missbrauch begrenzt Rondina die Anzahl Nachrichten pro Gespräch und neue Gespräche pro Besucher und Tag.
         </p>
         <p>
           5.3 Support per E-Mail an <a href="mailto:anton@jimp.ai">anton@jimp.ai</a>, Antwort in der Regel innert 1 Arbeitstag.
@@ -143,7 +143,7 @@ export default function AgbPage() {
         <p>6.1 jimp.ai haftet für Schäden, die jimp.ai absichtlich oder grobfahrlässig verursacht, unbeschränkt.</p>
         <p>
           6.2 Für leichte Fahrlässigkeit haftet jimp.ai nur für direkte Schäden und höchstens bis zur Summe, die der Kunde in den 12 Monaten
-          vor dem Schadenfall für Dimmi bezahlt hat. Für entgangenen Gewinn, verpasste Anfragen, Folgeschäden und Datenverlust bei leichter
+          vor dem Schadenfall für Rondina bezahlt hat. Für entgangenen Gewinn, verpasste Anfragen, Folgeschäden und Datenverlust bei leichter
           Fahrlässigkeit haftet jimp.ai nicht, soweit gesetzlich zulässig.
         </p>
         <p>
