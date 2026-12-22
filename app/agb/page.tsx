@@ -19,7 +19,7 @@ export default function AgbPage() {
       </header>
       <main className="mx-auto max-w-[760px] px-6 pb-20 pt-10 leading-relaxed text-ink-2 sm:px-8 [&_a]:underline [&_li]:mt-1.5 [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:pl-6">
         <h1 className="font-display text-4xl font-extrabold text-ink">Allgemeine Geschäftsbedingungen (AGB)</h1>
-        <p className="text-sm text-muted">Rondina by jimp.ai · Stand: 21. Dezember 2026</p>
+        <p className="text-sm text-muted">Rondina by jimp.ai · Stand: 22. Dezember 2026</p>
 
         <H2>1. Parteien, Geltung und Vertragsschluss</H2>
         <p>
