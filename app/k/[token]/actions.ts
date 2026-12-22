@@ -16,7 +16,7 @@ export async function saveSettings(form: FormData) {
   const site = await siteByToken(token)
   if (!site) throw new Error('Unbekannter Link')
   const { error } = await db().from('dimmi_sites').update(settingsFromForm(form)).eq('id', site.id)
-  back(token, error ? `Fehler: ${error.message}` : 'Gespeichert. Dimmi nutzt die neuen Infos ab sofort.')
+  back(token, error ? `Fehler: ${error.message}` : 'Gespeichert. Rondina nutzt die neuen Infos ab sofort.')
 }
 
 export async function importWebsite(form: FormData) {

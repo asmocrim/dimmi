@@ -8,7 +8,7 @@ import { env } from '@/lib/env'
 import { importWebsite, saveSettings } from './actions'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = { title: 'Dimmi', robots: { index: false } }
+export const metadata: Metadata = { title: 'Rondina', robots: { index: false } }
 
 const when = (iso: string) =>
   new Date(iso).toLocaleString('de-CH', { timeZone: 'Europe/Zurich', day: 'numeric', month: 'numeric', year: '2-digit', hour: '2-digit', minute: '2-digit' })
@@ -137,7 +137,7 @@ export default async function CustomerPage({ params, searchParams }: { params: P
         <div className="grid gap-2 border-t border-line pt-4">
           <h3 className="font-display font-bold">Text von der Website</h3>
           <p className="text-sm text-muted">
-            {site.website_url ? <>Dimmi kennt auch den Text von {site.website_url}. </> : null}
+            {site.website_url ? <>Rondina kennt auch den Text von {site.website_url}. </> : null}
             {site.website_read_at ? `Zuletzt eingelesen: ${when(site.website_read_at)}.` : 'Noch nicht eingelesen.'} Nach Änderungen an der Website hier neu einlesen.
           </p>
           <form action={importWebsite}>
@@ -153,7 +153,7 @@ export default async function CustomerPage({ params, searchParams }: { params: P
         </div>
       </section>
       <p className="text-center text-xs text-muted">
-        Dimmi by jimp.ai · Fragen? <a className="underline" href="mailto:anton@jimp.ai">anton@jimp.ai</a> · Gespräche werden nach 180 Tagen gelöscht.
+        Rondina by jimp.ai · Fragen? <a className="underline" href="mailto:anton@jimp.ai">anton@jimp.ai</a> · Gespräche werden nach 180 Tagen gelöscht.
       </p>
     </main>
   )

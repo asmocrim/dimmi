@@ -42,9 +42,9 @@ export function SettingsFields({ s }: { s?: Site }) {
         </div>
       </div>
       <div>
-        <label className="label" htmlFor="knowledge">Eure Infos für Dimmi</label>
+        <label className="label" htmlFor="knowledge">Eure Infos für Rondina</label>
         <p className="mb-2 text-sm text-muted">
-          Öffnungszeiten, Preise, Leistungen, Anfahrt, häufige Fragen. Was hier steht, gilt vor dem Text von der Website. Was nirgends steht, erfindet Dimmi nicht.
+          Öffnungszeiten, Preise, Leistungen, Anfahrt, häufige Fragen. Was hier steht, gilt vor dem Text von der Website. Was nirgends steht, erfindet Rondina nicht.
         </p>
         <textarea className="input min-h-72 font-mono text-sm" id="knowledge" name="knowledge" defaultValue={s?.knowledge ?? ''} maxLength={30000} />
       </div>

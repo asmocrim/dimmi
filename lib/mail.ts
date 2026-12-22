@@ -22,16 +22,16 @@ export async function sendLeadMail(opts: {
     '',
     lead.message,
   ]
-  const chat = opts.transcript.map((m) => `${m.role === 'user' ? 'Besucher' : 'Dimmi'}: ${m.content}`).join('\n\n')
-  const text = `Neue Anfrage über den Website-Chat von ${opts.siteName}\n\n${lines.join('\n')}\n\n--- Gespräch ---\n\n${chat}\n\nAlle Gespräche: ${opts.customerPageUrl}\n\nDimmi by jimp.ai`
+  const chat = opts.transcript.map((m) => `${m.role === 'user' ? 'Besucher' : 'Rondina'}: ${m.content}`).join('\n\n')
+  const text = `Neue Anfrage über den Website-Chat von ${opts.siteName}\n\n${lines.join('\n')}\n\n--- Gespräch ---\n\n${chat}\n\nAlle Gespräche: ${opts.customerPageUrl}\n\nRondina by jimp.ai`
   const html = `<div style="font-family:Inter,Arial,sans-serif;font-size:15px;line-height:1.5;color:#0F2E2A;max-width:560px">
 <p style="font-size:13px;color:#56706A;margin:0 0 8px">Neue Anfrage über den Website-Chat von ${escapeHtml(opts.siteName)}</p>
 <h2 style="margin:0 0 12px;font-size:20px">${escapeHtml(lead.name)}</h2>
 <p style="margin:0 0 12px">${lead.email ? `E-Mail: <a href="mailto:${escapeHtml(lead.email)}">${escapeHtml(lead.email)}</a><br>` : ''}${lead.phone ? `Telefon: <a href="tel:${escapeHtml(lead.phone.replace(/[^\d+]/g, ''))}">${escapeHtml(lead.phone)}</a><br>` : ''}${opts.pageUrl ? `Seite: ${escapeHtml(opts.pageUrl)}` : ''}</p>
 <p style="margin:0 0 20px;padding:12px 14px;background:#E7FAF1;border-radius:12px">${escapeHtml(lead.message).replace(/\n/g, '<br>')}</p>
 <p style="font-size:13px;font-weight:600;margin:0 0 6px">Gespräch</p>
-${opts.transcript.map((m) => `<p style="margin:0 0 8px;font-size:14px"><b>${m.role === 'user' ? 'Besucher' : 'Dimmi'}:</b> ${escapeHtml(m.content).replace(/\n/g, '<br>')}</p>`).join('')}
-<p style="margin:20px 0 0;font-size:13px"><a href="${escapeHtml(opts.customerPageUrl)}">Alle Gespräche ansehen</a> · Dimmi by jimp.ai</p>
+${opts.transcript.map((m) => `<p style="margin:0 0 8px;font-size:14px"><b>${m.role === 'user' ? 'Besucher' : 'Rondina'}:</b> ${escapeHtml(m.content).replace(/\n/g, '<br>')}</p>`).join('')}
+<p style="margin:20px 0 0;font-size:13px"><a href="${escapeHtml(opts.customerPageUrl)}">Alle Gespräche ansehen</a> · Rondina by jimp.ai</p>
 </div>`
   try {
     const res = await fetch('https://api.resend.com/emails', {
